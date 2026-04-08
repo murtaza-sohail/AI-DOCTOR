@@ -1,0 +1,8 @@
+gradio
+groq
+elevenlabs
+openai
+google-generativeai
+gTTS
+python-dotenv
+pillow
